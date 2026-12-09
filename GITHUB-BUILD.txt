@@ -1,0 +1,56 @@
+GITHUB SE APK BANANA — BINA ANDROID STUDIO KE
+==============================================
+Camera app ka APK GitHub ke computer par bane ga.
+Laptop par kuch install nahi karna. Sirf browser chahiye.
+
+STEP 1 — ZIP KHOLO
+Is zip ko laptop par extract karo. Ek folder bane ga: CameraApp
+Us folder ke ANDAR ye sab hai:
+  app, gradle, .github, gradlew, gradlew.bat,
+  build.gradle.kts, settings.gradle.kts, gradle.properties,
+  README-BUILD.txt, GITHUB-BUILD.txt (yehi file)
+Note: .github wala folder sab se zaroori hai — yehi GitHub ko
+APK banana sikhata hai. Ye chhupana nahi, sath upload hoga.
+
+STEP 2 — GITHUB PAR NAYA REPO BANAO
+1. Browser mein github.com kholo aur apne account se login karo
+   (tumhara account: fahadumrani)
+2. Upar right kone par + par click karo -> New repository
+3. Repository name: camera-app  (koi bhi naam chalega)
+4. Public select karo (APK sirf tum download karoge, Actions tez chalega)
+5. Neeche koi tick NA lagao (README / .gitignore wala box khali rakho)
+6. Create repository par click karo
+
+STEP 3 — FILES UPLOAD KARO
+1. Bane hue khali repo ke page par "uploading an existing file" par click karo
+2. Ab Windows Explorer mein CameraApp folder ke ANDAR jao
+3. Ctrl + A dabao (andar ki TAMAM files aur folders select ho jayen ge,
+   .github sameet)
+4. Un sab ko ghaseet (drag) karke browser ke upload wale hisse par chor do
+5. Neeche "Commit changes" par click karo
+Note: CameraApp wala folder khud upload NAHI karna — us ke ANDAR ka
+saman repo ki sab se upar wali satah par hona chahiye. Repo ke page par
+ye dikhna chahiye: app, gradle, .github, gradlew, settings.gradle.kts
+
+STEP 4 — APK BANNE KA INTEZAR KARO
+1. Upload hote hi GitHub khud build shuru kar de ga
+2. Repo ke upar "Actions" tab par click karo
+3. "Build Camera APK" wali run chalti hui dikhe gi (peela ghaira)
+4. Thodi dair mein hare rang ka tick (✓) aa jaye ga = APK tayyar
+   Agar laal X aaye to us run ka screenshot bana kar Muse ko bhejo
+
+STEP 5 — APK DOWNLOAD KARO AUR PHONE PAR LAGAO
+1. Ussi Actions run ko kholo, neeche "Artifacts" hisse mein
+   "Camera-debug-apk" par click karo — ek zip download hoga
+2. Us zip ke andar app-debug.apk hai — yehi tumhari app hai
+3. APK ko phone mein bhejo (USB cable / WhatsApp / Bluetooth)
+4. Phone par file kholo -> Install
+   (Agar phone roke to "Install unknown apps" ki ijazat de dena —
+   ye tumhari apni app hai, Play Store se nahi aayi is liye phone poochta hai)
+5. Install hote hi apps ki list mein sirf "Camera" naam se aaye gi,
+   kholte hi seedha camera screen khule gi — koi logo nahi
+
+DOBARA APK BANANA HO TO
+Repo mein koi bhi change (nayi file upload) karte hi Actions khud
+naya APK bana de ga. Ya Actions tab -> Build Camera APK ->
+"Run workflow" par click karke bhi naya APK ban sakta hai.
