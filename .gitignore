@@ -1,0 +1,27 @@
+# Secrets - never commit
+.env
+*.key
+*.pem
+*.p12
+credentials*.json
+# Build output
+build/
+dist/
+out/
+bin/
+obj/
+*.apk
+*.aab
+*.exe
+*.dll
+# Dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.gradle/
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
